@@ -1,0 +1,412 @@
+{
+    "fields": {
+        "fnd6_capxs": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(assets, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(assets_curr, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(bookvalue_ps, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(capex, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(cash, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(cash_st, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(cashflow, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(cashflow_fin, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(cashflow_invst, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(cashflow_op, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(cogs, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(current_ratio, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(debt, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(debt_lt, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(debt_st, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(depre_amort, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(ebit, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(ebitda, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(employee, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(enterprise_value, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(eps, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(equity, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_acdo, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_acodo, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_acox, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_acqgdwl, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_acqintan, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_adesinda_curcd, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_aldo, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_am, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_aodo, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_aox, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_aqc, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_aqi, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_aqs, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_beta, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_capxv, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_ceql, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_ch, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_ci, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_cibegni, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_cicurr, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_cik, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_cimii, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_ciother, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize(ts_backfill(fnd6_cipen, 120), std=4)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        }
+    },
+    "templates": {
+        "multiply(sign(ts_delta({field1}, {day})), rank(ts_std_dev(rank({field2}), {day})))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "trade_when(ts_mean(ts_delta({field2},{day}),{day}) > 0, rank(ts_delta({field1},{day})), -1 * rank(ts_delta({field1},{day})))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(ts_corr(rank({field1}), rank({field2}), {day}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "divide(rank(subtract({field1}, ts_delay({field1}, {day}))), rank(add(abs(ts_delta({field2}, {day})), 0.001)))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(ts_corr(ts_rank({field1},{day}), ts_rank({field2},{day}), {day}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "multiply(rank(ts_zscore({field1},{day})), rank(ts_zscore({field2},{day})))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "trade_when(ts_rank({field1},{day}) > {threshold}, rank({field2}), -1 * rank({field2}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(ts_corr(ts_rank(ts_delta({field1},{day}),{day}), ts_rank(ts_mean({field2},{day}),{day}), {day}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(ts_delta(ts_delta({field1}, {day}), {day}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "multiply(rank(ts_mean({field1},{day})), sign(subtract(ts_mean({field1},{day}), {field1})))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "zscore(divide(ts_mean({field1},{day}), add(ts_mean({field2},{day}), 0.001)))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(subtract(ts_rank({field1},{day}), ts_rank({field2},{day})))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "{cs_op}({ts_op}({field1}, {day}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(subtract(ts_argmax({field1}, {day}), ts_argmin({field2}, {day})))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(ts_corr(ts_delta({field1}, {day}), ts_delta({field2}, {day}), {day}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "signed_power(rank(ts_zscore({field1},{day})), 2)": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(ts_zscore(divide({field1}, add({field2}, 0.001)), {day}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "rank(ts_delta(ts_delta(ts_delta({field1}, {day}), {day}), {day}))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "divide({cs_op}(ts_delta({field1},{day})), add(ts_std_dev({field1},{day}), 0.001))": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        }
+    },
+    "cs_ops": {
+        "rank": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "zscore": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "normalize": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "scale": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "winsorize": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        }
+    },
+    "days": {
+        "10": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "20": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "60": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "120": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "240": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        }
+    },
+    "decays": {
+        "0": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "1": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "4": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        },
+        "10": {
+            "hits": 0,
+            "attempts": 0,
+            "score": 0.5
+        }
+    }
+}
